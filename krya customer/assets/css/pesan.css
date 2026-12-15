@@ -1,0 +1,487 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap');
+
+:root {
+    --purple: #5F3ADD;
+    --background: #FEF7FF;
+    --text: #484555;
+    --heading: #221537;
+    --muted: #797587;
+    --border: #E9E2EF;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    background: var(--background);
+    color: var(--text);
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+/* NAVBAR */
+.navbar {
+    height: 87px;
+    padding: 0 50px;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    position: relative;
+    background: rgba(255,255,255,.55);
+    border-bottom: 1px solid #eee8f2;
+    z-index: 10;
+    backdrop-filter: blur(12px);
+}
+
+.logo img {
+    width: 100px;
+    height: auto;
+    display: block;
+}
+
+.nav-links {
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+.nav-links a {
+    font-size: 18px;
+    font-weight: 700;
+    color: #484555;
+    padding: 8px 0;
+    white-space: nowrap;
+}
+
+.nav-links a.active {
+    color: var(--purple);
+    border-bottom: 2px solid var(--purple);
+}
+
+/* HALAMAN */
+.page-container {
+    max-width: 1440px;
+    margin: auto;
+    padding: 25px 54px 60px;
+}
+
+.back-link {
+    display: inline-block;
+    font-size: 13px;
+    font-weight: 600;
+    margin: 0 0 42px;
+}
+
+.booking-layout {
+    display: grid;
+    grid-template-columns: minmax(0, 1.35fr) minmax(350px, 1fr);
+    gap: 38px;
+    align-items: start;
+}
+
+/* KARTU FORM */
+.form-card {
+    background: white;
+    border: 1px solid #eee8f2;
+    border-radius: 19px;
+    padding: 38px;
+    box-shadow: 0 8px 25px rgba(95,58,221,.12);
+}
+
+.form-card h1 {
+    font-size: 22px;
+    font-weight: 700;
+    color: var(--heading);
+    margin-bottom: 4px;
+}
+
+.form-subtitle {
+    font-size: 13px;
+    color: var(--muted);
+    margin-bottom: 28px;
+}
+
+.form-group {
+    margin-bottom: 25px;
+}
+
+.form-group label {
+    display: block;
+    color: var(--heading);
+    font-size: 13px;
+    font-weight: 700;
+    margin-bottom: 9px;
+}
+
+.form-group label span,
+.required-note span {
+    color: #B43D5B;
+}
+
+.form-group input[type="text"],
+.form-group input[type="date"],
+.form-group textarea {
+    width: 100%;
+    border: 1px solid #E5DDED;
+    border-radius: 12px;
+    padding: 13px 15px;
+    background: #F7F0FC;
+    color: var(--heading);
+    font-family: inherit;
+    font-size: 13px;
+    outline: none;
+    transition: .2s;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+    border-color: var(--purple);
+    box-shadow: 0 0 0 3px rgba(95,58,221,.08);
+}
+
+.form-group input::placeholder,
+.form-group textarea::placeholder {
+    color: #898394;
+}
+
+.form-group textarea {
+    min-height: 204px;
+    resize: vertical;
+    line-height: 1.7;
+}
+
+/* UPLOAD */
+.upload-box {
+    width: 100%;
+    min-height: 132px;
+    border: 2px dashed #CDB9E8;
+    border-radius: 12px;
+    background: #F7F0FC;
+    display: flex !important;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    gap: 10px;
+    cursor: pointer;
+    padding: 18px;
+}
+
+.upload-icon {
+    width: 34px;
+    height: 34px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 10px;
+    background: #E9DFFF;
+    color: var(--purple);
+    font-size: 21px;
+}
+
+.upload-box strong {
+    font-size: 11px;
+    color: var(--heading);
+}
+
+.upload-box strong span {
+    color: var(--purple);
+    text-decoration: underline;
+}
+
+.upload-box small {
+    color: var(--muted);
+    font-size: 10px;
+    font-weight: 400;
+}
+
+#file-name {
+    font-size: 11px;
+    color: var(--purple);
+    overflow-wrap: anywhere;
+}
+
+.required-note {
+    font-size: 11px;
+    color: var(--text);
+    margin: 28px 0 35px;
+}
+
+.submit-button {
+    display: block;
+    width: 95%;
+    margin: 0 auto;
+    padding: 14px;
+    border: none;
+    border-radius: 12px;
+    background: var(--purple);
+    color: white;
+    font-family: inherit;
+    font-size: 12px;
+    font-weight: 700;
+    cursor: pointer;
+    box-shadow: 0 3px 6px rgba(0,0,0,.2);
+    transition: .2s;
+}
+
+.submit-button:hover {
+    background: #4D2BC9;
+    transform: translateY(-1px);
+}
+
+/* RINGKASAN */
+.summary-card {
+    background: white;
+    border: 1px solid #eee8f2;
+    border-radius: 17px;
+    padding: 25px;
+    box-shadow: 0 3px 12px rgba(0,0,0,.04);
+}
+
+.summary-card h2 {
+    color: var(--heading);
+    font-size: 15px;
+    font-weight: 700;
+    padding-bottom: 15px;
+    border-bottom: 1px solid #F0EDF2;
+}
+
+.summary-service {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 13px 0 17px;
+    border-bottom: 1px solid #F0EDF2;
+}
+
+.summary-service img {
+    width: 75px;
+    height: 75px;
+    object-fit: cover;
+    border: 1px solid #eee;
+    border-radius: 12px;
+}
+
+.summary-service-info {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    min-width: 0;
+}
+
+.summary-artist {
+    color: var(--text);
+    font-size: 10px;
+}
+
+.summary-service-info strong {
+    color: var(--heading);
+    font-size: 12px;
+    line-height: 1.5;
+}
+
+.summary-service-info small {
+    color: var(--muted);
+    font-size: 10px;
+}
+
+.price-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 12px;
+    padding: 8px 0;
+    font-size: 12px;
+}
+
+.price-row strong {
+    color: var(--heading);
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+.summary-total {
+    border-top: 1px solid #F0EDF2;
+    margin-top: 12px;
+    padding-top: 24px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+}
+
+.summary-total div {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+}
+
+.summary-total span {
+    color: var(--muted);
+    font-size: 11px;
+}
+
+.summary-total small {
+    color: var(--muted);
+    font-size: 10px;
+    font-weight: 600;
+}
+
+.summary-total > strong {
+    color: var(--purple);
+    font-size: 20px;
+    font-weight: 800;
+    white-space: nowrap;
+}
+
+/* PESAN ERROR */
+.error-message {
+    background: #FFF0F2;
+    border: 1px solid #F3C8D0;
+    color: #A8334E;
+    border-radius: 10px;
+    padding: 13px 16px;
+    font-size: 12px;
+    margin-bottom: 20px;
+}
+
+/* BERHASIL */
+.success-card {
+    max-width: 650px;
+    margin: 50px auto;
+    padding: 45px 30px;
+    text-align: center;
+    background: white;
+    border-radius: 18px;
+    box-shadow: 0 8px 25px rgba(95,58,221,.12);
+}
+
+.success-icon {
+    width: 55px;
+    height: 55px;
+    margin: 0 auto 18px;
+    border-radius: 50%;
+    background: #E2F8ED;
+    color: #16845C;
+    font-size: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.success-card h1 {
+    font-size: 22px;
+    color: var(--heading);
+    margin-bottom: 12px;
+}
+
+.success-card p {
+    font-size: 13px;
+    line-height: 1.7;
+}
+
+.order-number {
+    margin-top: 15px;
+    font-weight: 700;
+}
+
+.success-note {
+    margin-top: 12px;
+    color: var(--muted);
+}
+
+.back-button {
+    display: inline-block;
+    margin-top: 25px;
+    padding: 13px 25px;
+    border-radius: 30px;
+    background: var(--purple);
+    color: white;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+/* RESPONSIVE */
+@media (max-width: 850px) {
+    .page-container {
+        padding: 25px 22px 45px;
+    }
+
+    .booking-layout {
+        grid-template-columns: 1fr;
+        gap: 22px;
+    }
+
+    .navbar {
+        padding: 0 24px;
+    }
+
+    .nav-links {
+        gap: 18px;
+    }
+
+    .nav-links a {
+        font-size: 14px;
+    }
+}
+
+@media (max-width: 560px) {
+    .navbar {
+        height: auto;
+        min-height: 75px;
+        padding: 15px;
+        flex-wrap: wrap;
+    }
+
+    .logo img {
+        width: 80px;
+    }
+
+    .nav-links {
+        position: static;
+        transform: none;
+        order: 3;
+        width: 100%;
+        justify-content: space-between;
+        gap: 8px;
+    }
+
+    .nav-links a {
+        font-size: 11px;
+    }
+
+    .page-container {
+        padding: 20px 13px 35px;
+    }
+
+    .back-link {
+        margin-bottom: 25px;
+    }
+
+    .form-card {
+        padding: 23px 18px;
+    }
+
+    .form-card h1 {
+        font-size: 19px;
+    }
+
+    .summary-card {
+        padding: 20px;
+    }
+
+    .summary-total > strong {
+        font-size: 17px;
+    }
+}
