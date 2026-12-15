@@ -1,0 +1,460 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap');
+
+:root {
+    --purple: #5F3ADD;
+    --background: #FEF7FF;
+    --text: #484555;
+    --heading: #221537;
+    --muted: #797587;
+    --border: #eee8f2;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    background: var(--background);
+    color: var(--text);
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+/* NAVBAR */
+/* NAVBAR */
+.navbar {
+    height: 87px;
+    padding: 0 24px;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    position: relative;
+    background: rgba(255,255,255,.55);
+    border-bottom: 1px solid #eee8f2;
+    top: 0;
+    z-index: 10;
+    backdrop-filter: blur(12px);
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+}
+
+.logo img {
+    width: 100px;
+    display: block;
+}
+
+.nav-links {
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+.nav-links a {
+    font-size: 18px;
+    font-weight: 700;
+    color: #484555;
+    padding: 8px 0;
+    white-space: nowrap;
+}
+
+.nav-links a.active {
+    color: #5F3ADD;
+    border-bottom: 2px solid #5F3ADD;
+}
+
+/* PAGE */
+.page-container {
+    max-width: 1440px;
+    margin: auto;
+    padding: 25px 50px 60px;
+}
+
+.back-link {
+    display: inline-block;
+    font-size: 12px;
+    font-weight: 600;
+    margin: 0 0 32px;
+    color: var(--text);
+}
+
+.detail-layout {
+    display: grid;
+    grid-template-columns: minmax(0, 1.65fr) minmax(0, 1fr);
+    gap: 18px;
+    align-items: start;
+}
+
+/* KARTU KARYA */
+.artwork-card,
+.description-card,
+.order-card,
+.reviews-section {
+    background: white;
+    border: 1px solid rgba(201,196,216,.3);
+    border-radius: 16px;
+    box-shadow: 0 3px 10px rgba(50,30,80,.06);
+}
+
+.artwork-card {
+    padding: 30px;
+    overflow: hidden;
+}
+
+.main-artwork {
+    width: 100%;
+    aspect-ratio: 730 / 455;
+    object-fit: cover;
+    display: block;
+    border-radius: 12px 12px 0 0;
+}
+
+.artwork-content {
+    padding-top: 15px;
+}
+
+.artwork-content h1 {
+    font-size: 20px;
+    color: var(--heading);
+    font-weight: 700;
+    margin-bottom: 14px;
+}
+
+.terms-title {
+    font-size: 13px;
+    color: var(--heading);
+    margin-bottom: 10px;
+}
+
+.terms-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+}
+
+.terms-box {
+    border-radius: 12px;
+    padding: 14px;
+    font-size: 10px;
+    line-height: 1.8;
+    border: 1px solid #eee5f8;
+}
+
+.terms-box h3 {
+    font-size: 11px;
+    margin-bottom: 6px;
+}
+
+.terms-box ul {
+    padding-left: 15px;
+}
+
+.do-box {
+    background: #F7F0FF;
+}
+
+.do-box h3,
+.do-box li::marker {
+    color: #7045D8;
+}
+
+.dont-box {
+    background: #FFF1F5;
+}
+
+.dont-box h3,
+.dont-box li::marker {
+    color: #B43D5B;
+}
+
+/* KOLOM KANAN */
+.right-column {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.description-card {
+    padding: 17px;
+    min-height: 300px;
+}
+
+.description-card h2 {
+    color: var(--purple);
+    font-size: 15px;
+    margin-bottom: 12px;
+}
+
+.description-card p {
+    font-size: 11px;
+    line-height: 1.8;
+    overflow-wrap: anywhere;
+}
+
+.skill-text,
+.estimate-text {
+    margin-top: 14px;
+}
+
+.order-card {
+    padding: 18px;
+}
+
+.artist-profile {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding-bottom: 16px;
+    border-bottom: 1px solid #eee;
+}
+
+.artist-avatar {
+    width: 46px;
+    height: 46px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 2px solid #e7d9ff;
+}
+
+.artist-profile strong {
+    color: var(--heading);
+    font-size: 17px;
+}
+
+.price-heading {
+    color: var(--muted);
+    font-size: 9px;
+    font-weight: 700;
+    margin-top: 17px;
+}
+
+.price-line {
+    display: flex;
+    align-items: baseline;
+    gap: 6px;
+    margin: 4px 0 14px;
+    color: var(--heading);
+}
+
+.price-line span {
+    font-size: 12px;
+}
+
+.price-line strong {
+    font-size: 25px;
+    font-weight: 800;
+}
+
+/* LISENSI */
+.license-option {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 8px;
+    min-height: 33px;
+    font-size: 10px;
+}
+
+.license-option label {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    cursor: pointer;
+}
+
+.license-option input {
+    width: 16px;
+    height: 16px;
+    accent-color: var(--purple);
+    cursor: pointer;
+}
+
+.license-option strong {
+    color: var(--heading);
+    font-size: 10px;
+}
+
+.license-option > span {
+    color: var(--muted);
+    white-space: nowrap;
+}
+
+.license-info {
+    font-size: 11px;
+}
+
+/* TOMBOL */
+.order-button {
+    width: 100%;
+    margin-top: 17px;
+    border: 0;
+    border-radius: 30px;
+    padding: 13px 15px;
+    background: #603BE0;
+    color: white;
+    font-family: inherit;
+    font-size: 11px;
+    font-weight: 700;
+    cursor: pointer;
+    box-shadow: 0 3px 6px #603be044;
+}
+
+.order-button span {
+    margin-left: 6px;
+    font-size: 15px;
+}
+
+.order-button:hover {
+    background: #4e2dc5;
+}
+
+.order-button.disabled {
+    background: #aaa3ba;
+    cursor: not-allowed;
+}
+
+.estimate-note {
+    font-size: 10px;
+    color: var(--muted);
+    margin-top: 10px;
+}
+
+/* ULASAN */
+.reviews-section {
+    width: calc((100% - 18px) * .623);
+    margin-top: 35px;
+    min-height: 300px;
+    padding: 25px;
+}
+
+.reviews-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.reviews-header h2 {
+    font-size: 16px;
+    color: var(--heading);
+}
+
+.reviews-header p {
+    color: var(--muted);
+    font-size: 10px;
+    margin-top: 4px;
+}
+
+.empty-reviews {
+    text-align: center;
+    padding: 55px 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+}
+
+.empty-reviews span {
+    color: #b5a2e9;
+    font-size: 30px;
+}
+
+.empty-reviews strong {
+    font-size: 13px;
+    color: var(--heading);
+}
+
+.empty-reviews p {
+    font-size: 11px;
+    color: var(--muted);
+}
+
+/* FOOTER */
+.footer {
+    text-align: center;
+    padding: 25px;
+    font-size: 10px;
+    color: var(--muted);
+}
+
+/* RESPONSIVE */
+@media (max-width: 850px) {
+    .navbar {
+        padding: 0 20px;
+    }
+
+    .nav-links {
+        gap: 15px;
+    }
+
+    .nav-links a {
+        font-size: 13px;
+    }
+
+    .page-container {
+        padding: 25px 20px 45px;
+    }
+
+    .detail-layout {
+        grid-template-columns: 1fr;
+    }
+
+    .reviews-section {
+        width: 100%;
+    }
+}
+
+@media (max-width: 560px) {
+    .navbar {
+        height: auto;
+        min-height: 75px;
+        flex-wrap: wrap;
+        padding: 15px;
+        gap: 12px;
+    }
+
+    .logo img {
+        width: 80px;
+    }
+
+    .nav-links {
+        width: 100%;
+        justify-content: space-between;
+        gap: 8px;
+    }
+
+    .nav-links a {
+        font-size: 11px;
+    }
+
+    .page-container {
+        padding: 20px 12px 35px;
+    }
+
+    .artwork-card {
+        padding: 15px;
+    }
+
+    .terms-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .artwork-content h1 {
+        font-size: 17px;
+    }
+
+    .reviews-section {
+        padding: 18px;
+    }
+}
